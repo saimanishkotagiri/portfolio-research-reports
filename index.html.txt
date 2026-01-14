@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotagiri Sai Manish | Investment Banking Professional | Accounting Professional</title>
+    <style>
+        :root {
+            --primary-blue: #1E40AF;
+            --blue-light: #60A5FA;
+            --bg-cream: #F8FAFC;
+            --white-pure: #FFFFFF;
+            --navy-dark: #1E293B;
+            --gray-soft: #F1F5F9;
+            --gray-medium: #E2E8F0;
+            --text-dark: #0F172A;
+            --text-muted: #64748B;
+            --shadow-main: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+            --shadow-blue: 0 20px 40px rgba(30, 64, 175, 0.2);
+            --gradient-blue: linear-gradient(135deg, #1E40AF 0%, #3B82F6 50%, #1E40AF 100%);
+            --gradient-slate: linear-gradient(135deg, #1E293B 0%, #475569 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: var(--bg-cream);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navigation - Premium Glass Effect */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border-bottom: 1px solid rgba(30, 64, 175, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        nav.scrolled {
+            box-shadow: var(--shadow-main);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 24px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: var(--gradient-blue);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 36px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            position: relative;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-blue);
+            border-radius: 2px;
+            transform: translateX(-50%);
+            transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section - Executive Level */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: linear-gradient(135deg, 
+                rgba(248, 250, 252, 0.9) 0%, 
+                rgba(241, 245, 249, 0.7) 50%, 
+                rgba(248, 250, 252, 0.9) 100%);
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 1000px;
+            margin: 0 auto;
+            animation: fadeInUp 1.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(30, 64, 175, 0.15);
+            backdrop-filter: blur(15px);
+            padding: 14px 28px;
+            border-radius: 50px;
+            border: 2px solid rgba(30, 64, 175, 0.3);
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 32px;
+            color: var(--primary-blue);
+            letter-spacing: 0.5px;
+            box-shadow: 0 8px 25px rgba(30, 64, 175, 0.15);
+        }
+
+        h1 {
+            font-size: clamp(4rem, 9vw, 7.5rem);
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 28px;
+            background: var(--gradient-blue);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.03em;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            color: var(--text-muted);
+            margin-bottom: 56px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.9;
+            font-weight: 400;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-primary, .cta-secondary {
+            padding: 20px 48px;
+            border-radius: 50px;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-primary {
+            background: var(--gradient-blue);
+            color: white;
+            box-shadow: var(--shadow-blue);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-6px) scale(1.02);
+            box-shadow: 0 35px 60px rgba(30, 64, 175, 0.35);
+        }
+
+        .cta-secondary {
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--navy-dark);
+            border: 2px solid var(--primary-blue);
+            font-weight: 700;
+        }
+
+        .cta-secondary:hover {
+            background: var(--primary-blue);
+            color: white;
+            transform: translateY(-4px);
+            box-shadow: 0 25px 50px rgba(30, 64, 175, 0.3);
+        }
+
+        /* Sections - Ultra Clean */
+        section {
+            padding: 140px 0;
+        }
+
+        section:nth-child(even) {
+            background: linear-gradient(135deg, #FEFEFE 0%, var(--gray-soft) 100%);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 100px;
+        }
+
+        h2 {
+            font-size: clamp(2.8rem, 6vw, 4.5rem);
+            font-weight: 900;
+            margin-bottom: 28px;
+            background: var(--gradient-blue);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.02em;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 5px;
+            background: var(--gradient-blue);
+            border-radius: 3px;
+            box-shadow: 0 4px 15px rgba(30, 64, 175, 0.3);
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            font-size: 1.3rem;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* NEW: Resources Section */
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 32px;
+        }
+
+        .resource-card {
+            background: var(--white-pure);
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-12px);
+            box-shadow: var(--shadow-blue);
+        }
+
+        .resource-type {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--gradient-blue);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .resource-preview {
+            height: 220px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--blue-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .resource-preview::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .resource-icon {
+            font-size: 3.5rem;
+            z-index: 2;
+            filter: drop-shadow(0 4px 12px rgba(0,0,0,0.3));
+        }
+
+        .resource-content {
+            padding: 32px;
+        }
+
+        .resource-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .resource-description {
+            color: var(--text-muted);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+
+        .resource-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .resource-date {
+            font-weight: 500;
+        }
+
+        .resource-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 10px 20px;
+            border: 2px solid rgba(30, 64, 175, 0.2);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .resource-download:hover {
+            background: var(--gradient-blue);
+            color: white;
+            border-color: var(--primary-blue);
+            transform: translateY(-2px);
+        }
+
+        /* Skills - Executive Cards */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 40px;
+        }
+
+        .skill-card {
+            background: var(--white-pure);
+            border-radius: 28px;
+            padding: 60px 40px;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skill-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: var(--gradient-blue);
+            transform: scaleX(0);
+            transition: transform 0.5s ease;
+        }
+
+        .skill-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-16px);
+            box-shadow: var(--shadow-blue);
+        }
+
+        .skill-icon {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient-blue);
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px;
+            font-size: 2.5rem;
+            color: white;
+            box-shadow: 0 15px 35px rgba(30, 64, 175, 0.3);
+        }
+
+        .skill-card h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 24px;
+            color: var(--text-dark);
+        }
+
+        .skill-list {
+            list-style: none;
+            text-align: left;
+        }
+
+        .skill-list li {
+            padding: 12px 0;
+            color: var(--text-muted);
+            transition: all 0.3s ease;
+            position: relative;
+            padding-left: 32px;
+            font-weight: 500;
+        }
+
+        .skill-list li::before {
+            content: '▹';
+            position: absolute;
+            left: 0;
+            color: var(--primary-blue);
+            font-weight: 900;
+            font-size: 1.4rem;
+        }
+
+        .skill-list li:hover {
+            color: var(--text-dark);
+            padding-left: 36px;
+        }
+
+        /* Projects - Showcase Quality */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 40px;
+        }
+
+        .project-card {
+            background: var(--white-pure);
+            border-radius: 28px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-card:hover {
+            transform: translateY(-20px);
+            box-shadow: var(--shadow-blue);
+        }
+
+        .project-header {
+            background: var(--gradient-slate);
+            padding: 40px;
+            text-align: center;
+        }
+
+        .project-header h3 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: white;
+            letter-spacing: -0.01em;
+        }
+
+        .project-body {
+            padding: 40px;
+        }
+
+        .project-body p {
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            line-height: 1.9;
+            font-size: 1.1rem;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .tech-tag {
+            background: rgba(30, 64, 175, 0.12);
+            color: var(--primary-blue);
+            padding: 10px 24px;
+            border-radius: 25px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            border: 1px solid rgba(30, 64, 175, 0.2);
+            transition: all 0.4s ease;
+        }
+
+        .tech-tag:hover {
+            background: var(--gradient-blue);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(30, 64, 175, 0.25);
+        }
+
+        .features h4 {
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+            font-weight: 800;
+        }
+
+        /* Contact - Professional */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 60px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: var(--white-pure);
+            border-radius: 28px;
+            padding: 60px;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding: 28px;
+            margin-bottom: 28px;
+            background: rgba(248, 250, 252, 0.6);
+            border-radius: 20px;
+            transition: all 0.4s ease;
+        }
+
+        .contact-item:hover {
+            background: rgba(30, 64, 175, 0.15);
+            transform: translateX(12px);
+            box-shadow: 0 15px 40px rgba(30, 64, 175, 0.12);
+        }
+
+        .contact-icon {
+            width: 72px;
+            height: 72px;
+            background: var(--gradient-blue);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: white;
+            box-shadow: 0 10px 30px rgba(30, 64, 175, 0.3);
+        }
+
+        .contact-link {
+            color: var(--primary-blue);
+            font-size: 1.4rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-link:hover {
+            color: var(--navy-dark);
+        }
+
+        .contact-label {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--white-pure);
+            text-align: center;
+            padding: 64px 0 40px;
+            border-top: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.04);
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 16px;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .resources-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scrollbar - Professional Blue */
+        ::-webkit-scrollbar {
+            width: 14px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(248, 250, 252, 0.5);
+            border-radius: 7px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--gradient-blue);
+            border-radius: 7px;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">KSM Finance</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Expertise</a></li>
+                <li><a href="#projects">Featured</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                Investment Banking Professional | Financial Modeling | M&A Specialist
+            </div>
+            <h1>Kotagiri Sai Manish</h1>
+            <p class="hero-subtitle">
+                Executive-level expertise in Financial Modeling, M&A Analysis, and Portfolio Optimization. 
+                Bridging accounting precision with strategic investment banking vision.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="cta-primary">View Portfolio</a>
+                <a href="#resources" class="cta-secondary">
+                    Download Resources →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="fade-in">
+        <div class="container">
+            <div class="section-header">
+                <h2>Investment Banking Professional</h2>
+                <p class="section-subtitle">
+                    Finance expert with proven track record in financial modeling, M&A analysis, and strategic portfolio management. 
+                    Currently pursuing MBA to master corporate finance and investment banking.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <div class="container">
+            <div class="section-header">
+                <h2>Core Competencies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">📈</div>
+                    <h3>Financial Modeling</h3>
+                    <ul class="skill-list">
+                        <li>Advanced Excel (INDEX+MATCH, VBA)</li>
+                        <li>DCF & LBO Modeling</li>
+                        <li>Portfolio Optimization</li>
+                        <li>Scenario & Sensitivity Analysis</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🏛️</div>
+                    <h3>Investment Banking</h3>
+                    <ul class="skill-list">
+                        <li>M&A Valuation & Structuring</li>
+                        <li>Due Diligence Execution</li>
+                        <li>Comps & Precedent Transactions</li>
+                        <li>Deal Advisory & Execution</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">💼</div>
+                    <h3>Accounting Expertise</h3>
+                    <ul class="skill-list">
+                        <li>Financial Accounting Standards</li>
+                        <li>Bank Reconciliation & GL</li>
+                        <li>Compliance & Month-end Close</li>
+                        <li>Audit Support & Reporting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Previous project cards remain the same -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>M&A Valuation Model</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>Enterprise-grade M&A model integrating 3-statement financials, DCF analysis, comparable companies, and precedent transactions for investment banking advisory.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Excel Advanced</span>
+                            <span class="tech-tag">DCF Modeling</span>
+                            <span class="tech-tag">Comps Analysis</span>
+                            <span class="tech-tag">LBO Framework</span>
+                        </div>
+                        <div class="features">
+                            <h4>Key Deliverables:</h4>
+                            <ul class="skill-list">
+                                <li>Integrated 3-statement financial model</li>
+                                <li>50+ comps database analysis</li>
+                                <li>Precedent transaction benchmarking</li>
+                                <li>Full sensitivity matrix</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Other project cards... -->
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW RESOURCES SECTION -->
+    <section id="resources" class="fade-in">
+        <div class="container">
+            <div class="section-header">
+                <h2>Finance Resources</h2>
+                <p class="section-subtitle">
+                    Download my latest financial models, market analysis, PowerBI dashboards, and investment research. 
+                    Regularly updated with fresh insights on markets and finance.
+                </p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-type">Excel Model</div>
+                    <div class="resource-preview">
+                        <div class="resource-icon">📊</div>
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-title">Q4 2025 DCF Valuation Model</div>
+                        <div class="resource-description">
+                            Complete 3-statement DCF model with sensitivity analysis, comps, and precedent transactions. 
+                            Includes macros and scenario builder.
+                        </div>
+                        <div class="resource-meta">
+                            <span class="resource-date">Jan 10, 2026</span>
+                            <a href="#" class="resource-download" download>Download Model ↓</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-type">PowerBI</div>
+                    <div class="resource-preview">
+                        <div class="resource-icon">📈</div>
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-title">NIFTY50 Portfolio Dashboard</div>
+                        <div class="resource-description">
+                            Interactive PowerBI dashboard tracking NIFTY50 performance, sector allocation, 
+                            risk metrics, and portfolio optimization.
+                        </div>
+                        <div class="resource-meta">
+                            <span class="resource-date">Jan 8, 2026</span>
+                            <a href="#" class="resource-download" download>Download PBIX ↓</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-type">Market Report</div>
+                    <div class="resource-preview">
+                        <div class="resource-icon">📋</div>
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-title">Weekly Market Outlook - Jan 2026</div>
+                        <div class="resource-description">
+                            Comprehensive market analysis covering NIFTY, BANKNIFTY, sector rotation, 
+                            technical levels, and macroeconomic insights.
+                        </div>
+                        <div class="resource-meta">
+                            <span class="resource-date">Jan 12, 2026</span>
+                            <a href="#" class="resource-download" download>Download PDF ↓</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-type">Excel Model</div>
+                    <div class="resource-preview">
+                        <div class="resource-icon">💹</div>
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-title">Monte Carlo Portfolio Optimizer</div>
+                        <div class="resource-description">
+                            Advanced portfolio optimization with 50K+ Monte Carlo simulations, 
+                            Sharpe ratio maximization, and risk analytics.
+                        </div>
+                        <div class="resource-meta">
+                            <span class="resource-date">Jan 5, 2026</span>
+                            <a href="#" class="resource-download" download>Download Model ↓</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-type">PPT Deck</div>
+                    <div class="resource-preview">
+                        <div class="resource-icon">📊</div>
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-title">M&A Case Study Presentation</div>
+                        <div class="resource-description">
+                            Complete M&A case study walkthrough with valuation, synergies, 
+                            accretion/dilution analysis, and deal structuring.
+                        </div>
+                        <div class="resource-meta">
+                            <span class="resource-date">Dec 28, 2025</span>
+                            <a href="#" class="resource-download" download>Download PPT ↓</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-type">Excel Model</div>
+                    <div class="resource-preview">
+                        <div class="resource-icon">🏦</div>
+                    </div>
+                    <div class="resource-content">
+                        <div class="resource-title">LBO Model Template</div>
+                        <div class="resource-description">
+                            Professional LBO model with IRR calculations, debt schedules, 
+                            exit multiples, and full returns waterfall.
+                        </div>
+                        <div class="resource-meta">
+                            <span class="resource-date">Jan 2, 2026</span>
+                            <a href="#" class="resource-download" download>Download Model ↓</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Connect</h2>
+                <p class="section-subtitle">
+                    Ready for M&A advisory, financial modeling projects, or investment banking discussions
+                </p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <div class="contact-label">Primary Email</div>
+                            <a href="mailto:saimanishkotagiri000@gmail.com" class="contact-link">saimanishkotagiri000@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <div class="contact-label">Professional Network</div>
+                            <a href="https://www.linkedin.com/in/sai-manish-kotagiri-425885243" target="_blank" class="contact-link">Sai Manish Kotagiri</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Kotagiri Sai Manish. All Rights Reserved.</p>
+            <p>Investment Banking | Financial Modeling | M&A Advisory</p>
+        </div>
+    </footer>
+
+    <script>
+        // Ultra-smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll enhancement
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Advanced scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
